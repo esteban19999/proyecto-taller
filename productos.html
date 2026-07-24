@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pantalones Style. - Productos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <nav class="menu-navegacion">
+        <h1 class="logo">Pantalones Style.</h1>
+        <div class="enlaces">
+            <a href="index.html">Inicio</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="productos.html" class="enlace-activo">Productos</a>
+        </div>
+    </nav>
+
+    <main class="contenedor-principal">
+        <h2 class="titulo-catalogo">Nuestro Catálogo de Pantalones</h2>
+
+        <section class="seccion-filtros">
+            <div class="barra-busqueda">
+                <input type="text" id ="buscador" placeholder="Buscar pantalones..." >
+                <select id="categoria">
+                    <option value="">Todas las categorías</option>
+                    <option value="jeans">Jeans</option>
+                    <option value="vestir">Pantalones de Vestir</option>
+                    <option value="cargo">Pantalones Cargo</option>
+                </select>
+            </div>  
+        </section> 
+
+            <p>Explora nuestra amplia gama de pantalones diseñados para cada ocasión. Desde jeans clásicos hasta pantalones de vestir elegantes, tenemos el estilo perfecto para ti.</p>
+        
+        <section class="cuadricula-productos">
+            
+            <div class="tarjeta-producto">
+                <img src="imagenes/jean.jpg" alt="Pantalón Jean Clásico" class="imagen-producto">
+                <div class="cuerpo-producto">
+                    <h3>Jean Slim Fit Clásico</h3>
+                    <p>El vaquero infaltable de mezclilla elástica. Ajuste moderno y máxima flexibilidad para el día a día.</p>
+                    <span class="precio">$45.00</span>
+                    <button class="boton-comprar">Comprar ahora</button>
+                </div>
+            </div>
+
+            <div class="tarjeta-producto">
+                <img src="imagenes/vestir.jpg" alt="Pantalón de Vestir" class="imagen-producto">
+                <div class="cuerpo-producto">
+                    <h3>Pantalón de Vestir Chino</h3>
+                    <p>Fabricado en algodón suave de corte recto. Ideal para la oficina o eventos casuales elegantes.</p>
+                    <span class="precio">$49.99</span>
+                    <button class="boton-comprar">Comprar ahora</button>
+                </div>
+            </div>
+
+            <div class="tarjeta-producto">
+                <img src="imagenes/cargo.jpg" alt="Pantalón Cargo" class="imagen-producto">
+                <div class="cuerpo-producto">
+                    <h3>Pantalón Cargo Urbano</h3>
+                    <p>Diseño cómodo con bolsillos laterales reforzados. Perfecto para un estilo urbano y aventurero.</p>
+                    <span class="precio">$55.00</span>
+                    <button class="boton-comprar">Comprar ahora</button>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <p>&copy; 2026 Pantalones Style. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

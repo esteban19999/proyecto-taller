@@ -1,0 +1,311 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8fafc;
+    color: #334155;
+    line-height: 1.6;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.menu-navegacion {
+    background-color: #0f172a;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    color: #818cf8;
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.enlaces a {
+    color: #94a3b8;
+    text-decoration: none;
+    margin-left: 24px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.enlaces a:hover {
+    color: #e2e8f0;
+}
+
+.enlaces .enlace-activo {
+    color: #818cf8;
+    border-bottom: 2px solid #818cf8;
+    padding-bottom: 4px;
+}
+
+.contenedor-principal {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.banner-bienvenida {
+    background-color: #312e81;
+    color: #ffffff;
+    padding: 60px 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 50px;
+}
+
+.banner-bienvenida h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.banner-bienvenida p {
+    font-size: 18px;
+    color: #c7d2fe;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+}
+
+.boton-accion {
+    display: inline-block;
+    background-color: #6366f1;
+    color: #ffffff;
+    padding: 14px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.boton-accion:hover {
+    background-color: #4f46e5;
+}
+
+.cuadricula-beneficios {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.tarjeta-beneficio {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    flex: 1;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.tarjeta-beneficio .icono {
+    font-size: 30px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.tarjeta-beneficio h3 {
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+.tarjeta-beneficio p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.tarjeta-nosotros {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.tarjeta-nosotros h2 {
+    color: #0f172a;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 10px;
+}
+
+.texto-destacado {
+    font-size: 18px;
+    color: #475569;
+    margin-bottom: 25px;
+}
+
+.tarjeta-nosotros h3 {
+    color: #2a170f;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.tarjeta-nosotros ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.tarjeta-nosotros li {
+    margin-bottom: 8px;
+}
+.seccion-filtros {
+    margin-bottom: 30px;
+}
+.barra-busqueda {
+    display:flex;
+    gap:16px;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+#buscador {
+    flex:2;
+    padding: 14px 20px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #f8fafc;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+#buscador:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+}
+#categoria {
+    flex: 1;                
+    min-width: 150px;       
+    padding: 14px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #ffffff;
+    color: #475569;
+    cursor: pointer;
+    outline: none;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+#categoria:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+}
+
+.titulo-catalogo {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #0f172a;
+    font-size: 28px;
+}
+
+.cuadricula-productos {
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+.tarjeta-producto {
+    background-color: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+}
+.tarjeta-producto:hover {
+    transform: translateY(-5px);
+}
+
+.imagen-producto { 
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    background-color: #ffffff;
+    padding: 15px;
+}
+
+
+
+.cuerpo-producto {
+    padding: 20px;
+    text-align: center;
+}
+
+.cuerpo-producto h3 {
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.cuerpo-producto p {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.precio {
+    display: block;
+    font-size: 24px;
+    font-weight: 800;
+    color: #4f46e5;
+    margin-bottom: 15px;
+}
+
+.boton-comprar {
+    width: 100%;
+    background-color: #0f172a;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.boton-comprar:hover {
+    background-color: #4f46e5;
+}
+
+.pie-pagina {
+    background-color: #0f172a;
+    color: #64748b;
+    padding: 25px;
+    margin-top: 60px;
+    text-align: center;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .menu-navegacion, .cuadricula-beneficios, .cuadricula-productos {
+        flex-direction: column;
+        text-align: center;
+    }
+    .barra-busqueda #buscador, .barra-busqueda #categoria {
+        width: 100%;
+    }   
+    .enlaces {
+        margin-top: 15px;
+    }
+    .enlaces a {
+        margin: 0 10px;
+    }
+    .tarjeta-beneficio, .tarjeta-producto {
+        margin-bottom: 20px;
+    }
+}
